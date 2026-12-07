@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:04:04.857212+00:00",
+  "generated_at": "2026-12-07T03:03:02.426282+00:00",
   "source": "https://www.kch.or.kr/user/board/lists/board_cd/notice",
   "keywords": [
     "전공의",
@@ -8,6 +8,49 @@
   "post_count": 20,
   "relevant_count": 1,
   "posts": [
+    {
+      "wr_no": 1026,
+      "title": "재단법인 광주기독병원  2주차장 신축공사 입찰공고",
+      "date": "2026-12-07",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1026",
+      "relevant": false,
+      "matched_keywords": [],
+      "detail_saved": false,
+      "detail": null
+    },
+    {
+      "wr_no": 1025,
+      "title": "간호조무사 1차합격자 발표",
+      "date": "2026-12-07",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1025",
+      "relevant": false,
+      "matched_keywords": [],
+      "detail_saved": false,
+      "detail": null
+    },
+    {
+      "wr_no": 1024,
+      "title": "★★2027년도 상반기 광주기독병원 전공의(레지던트 1년차) 모집 공고",
+      "date": "2026-11-25",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1024",
+      "relevant": true,
+      "matched_keywords": [
+        "전공의",
+        "레지던트"
+      ],
+      "detail_saved": false,
+      "detail": null
+    },
+    {
+      "wr_no": 1023,
+      "title": "★★2027년도 상반기 광주기독병원 인턴 모집 공고",
+      "date": "2026-11-25",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1023",
+      "relevant": false,
+      "matched_keywords": [],
+      "detail_saved": false,
+      "detail": null
+    },
     {
       "wr_no": 1022,
       "title": "간호조무사 채용공고",
@@ -33,29 +76,6 @@
       "title": "임상병리사  계약직 채용공고(병리과)",
       "date": "2026-11-25",
       "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1020",
-      "relevant": false,
-      "matched_keywords": [],
-      "detail_saved": false,
-      "detail": null
-    },
-    {
-      "wr_no": 1024,
-      "title": "★★2027년도 상반기 광주기독병원 전공의(레지던트 1년차) 모집 공고",
-      "date": "2026-11-25",
-      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1024",
-      "relevant": true,
-      "matched_keywords": [
-        "전공의",
-        "레지던트"
-      ],
-      "detail_saved": false,
-      "detail": null
-    },
-    {
-      "wr_no": 1023,
-      "title": "★★2027년도 상반기 광주기독병원 인턴 모집 공고",
-      "date": "2026-11-25",
-      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1023",
       "relevant": false,
       "matched_keywords": [],
       "detail_saved": false,
@@ -186,26 +206,6 @@
       "title": "간호사(면허증소지자) 3차전형 세부일정 공지사항",
       "date": "2026-10-30",
       "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1007",
-      "relevant": false,
-      "matched_keywords": [],
-      "detail_saved": false,
-      "detail": null
-    },
-    {
-      "wr_no": 1006,
-      "title": "간호사(2027졸업예정자) 최종합격자 공고",
-      "date": "2026-10-27",
-      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1006",
-      "relevant": false,
-      "matched_keywords": [],
-      "detail_saved": false,
-      "detail": null
-    },
-    {
-      "wr_no": 1005,
-      "title": "★★병동지원인력(간호조무사) 공채 최종합격자",
-      "date": "2026-10-27",
-      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1005",
       "relevant": false,
       "matched_keywords": [],
       "detail_saved": false,
