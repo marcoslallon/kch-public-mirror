@@ -1,9 +1,15 @@
 {
-  "generated_at": "2026-12-07T03:02:02.998707+00:00",
+  "generated_at": "2026-12-08T03:01:15.715628+00:00",
   "source": "https://sinim.kha.or.kr/board/nsinim/list?siteGb=SINIMNEW&siteCd=SINIMNEW&brdMstIdx=446",
   "scope": "public_list_only_no_login_or_detail",
   "post_count": 10,
   "posts": [
+    {
+      "brd_idx": 38176,
+      "category": "전형",
+      "title": "2027년도 상반기 레지던트 필기시험 고사장 안내",
+      "date": "2026-12-07"
+    },
     {
       "brd_idx": 38173,
       "category": "전형",
@@ -57,12 +63,6 @@
       "category": "전형",
       "title": "2026년도 하반기 인턴 모집 관련 의사국시전환성적표 발급 안내",
       "date": "2026-07-23"
-    },
-    {
-      "brd_idx": 38163,
-      "category": "전형",
-      "title": "2026년도 하반기 레지던트 상급년차 모집 공고",
-      "date": "2026-07-13"
     }
   ]
 }
