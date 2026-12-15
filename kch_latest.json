@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:04:10.825370+00:00",
+  "generated_at": "2026-12-15T03:03:04.596660+00:00",
   "source": "https://www.kch.or.kr/user/board/lists/board_cd/notice",
   "keywords": [
     "전공의",
@@ -8,6 +8,16 @@
   "post_count": 20,
   "relevant_count": 1,
   "posts": [
+    {
+      "wr_no": 1027,
+      "title": "★★간호조무사 공채 최종합격자",
+      "date": "2026-12-15",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1027",
+      "relevant": false,
+      "matched_keywords": [],
+      "detail_saved": false,
+      "detail": null
+    },
     {
       "wr_no": 1026,
       "title": "재단법인 광주기독병원  2주차장 신축공사 입찰공고",
@@ -196,16 +206,6 @@
       "title": "임상병리사 채용공고(진단검사의학과)",
       "date": "2026-11-03",
       "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1008",
-      "relevant": false,
-      "matched_keywords": [],
-      "detail_saved": false,
-      "detail": null
-    },
-    {
-      "wr_no": 1007,
-      "title": "간호사(면허증소지자) 3차전형 세부일정 공지사항",
-      "date": "2026-10-30",
-      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1007",
       "relevant": false,
       "matched_keywords": [],
       "detail_saved": false,
