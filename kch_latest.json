@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:04:13.733449+00:00",
+  "generated_at": "2026-12-16T03:03:04.119740+00:00",
   "source": "https://www.kch.or.kr/user/board/lists/board_cd/notice",
   "keywords": [
     "전공의",
@@ -8,6 +8,26 @@
   "post_count": 20,
   "relevant_count": 1,
   "posts": [
+    {
+      "wr_no": 1029,
+      "title": "간호사(면허증 소지자) 채용공고",
+      "date": "2026-12-15",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1029",
+      "relevant": false,
+      "matched_keywords": [],
+      "detail_saved": false,
+      "detail": null
+    },
+    {
+      "wr_no": 1028,
+      "title": "약무보조원(계약직) 채용공고",
+      "date": "2026-12-15",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1028",
+      "relevant": false,
+      "matched_keywords": [],
+      "detail_saved": false,
+      "detail": null
+    },
     {
       "wr_no": 1027,
       "title": "★★간호조무사 공채 최종합격자",
@@ -186,26 +206,6 @@
       "title": "방사선사(계약직) 채용공고",
       "date": "2026-11-04",
       "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1010",
-      "relevant": false,
-      "matched_keywords": [],
-      "detail_saved": false,
-      "detail": null
-    },
-    {
-      "wr_no": 1009,
-      "title": "임상병리사 채용공고(병리과)",
-      "date": "2026-11-03",
-      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1009",
-      "relevant": false,
-      "matched_keywords": [],
-      "detail_saved": false,
-      "detail": null
-    },
-    {
-      "wr_no": 1008,
-      "title": "임상병리사 채용공고(진단검사의학과)",
-      "date": "2026-11-03",
-      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1008",
       "relevant": false,
       "matched_keywords": [],
       "detail_saved": false,
