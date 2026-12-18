@@ -1,13 +1,25 @@
 {
-  "generated_at": "2026-12-17T03:04:04.941406+00:00",
+  "generated_at": "2026-12-18T03:03:03.207319+00:00",
   "source": "https://www.kch.or.kr/user/board/lists/board_cd/notice",
   "keywords": [
     "전공의",
     "레지던트"
   ],
   "post_count": 20,
-  "relevant_count": 1,
+  "relevant_count": 2,
   "posts": [
+    {
+      "wr_no": 1030,
+      "title": "2027년도 상반기 레지던트 1년차 합격자",
+      "date": "2026-12-18",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1030",
+      "relevant": true,
+      "matched_keywords": [
+        "레지던트"
+      ],
+      "detail_saved": false,
+      "detail": null
+    },
     {
       "wr_no": 1029,
       "title": "간호사(면허증 소지자) 채용공고",
@@ -29,20 +41,20 @@
       "detail": null
     },
     {
-      "wr_no": 1027,
-      "title": "★★간호조무사 공채 최종합격자",
-      "date": "2026-12-15",
-      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1027",
+      "wr_no": 1026,
+      "title": "재단법인 광주기독병원  2주차장 신축공사 입찰공고",
+      "date": "2026-12-07",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1026",
       "relevant": false,
       "matched_keywords": [],
       "detail_saved": false,
       "detail": null
     },
     {
-      "wr_no": 1026,
-      "title": "재단법인 광주기독병원  2주차장 신축공사 입찰공고",
-      "date": "2026-12-07",
-      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1026",
+      "wr_no": 1027,
+      "title": "★★간호조무사 공채 최종합격자",
+      "date": "2026-12-15",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1027",
       "relevant": false,
       "matched_keywords": [],
       "detail_saved": false,
@@ -200,19 +212,21 @@
       "matched_keywords": [],
       "detail_saved": false,
       "detail": null
-    },
-    {
-      "wr_no": 1010,
-      "title": "방사선사(계약직) 채용공고",
-      "date": "2026-11-04",
-      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1010",
-      "relevant": false,
-      "matched_keywords": [],
-      "detail_saved": false,
-      "detail": null
     }
   ],
   "relevant_posts": [
+    {
+      "wr_no": 1030,
+      "title": "2027년도 상반기 레지던트 1년차 합격자",
+      "date": "2026-12-18",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1030",
+      "relevant": true,
+      "matched_keywords": [
+        "레지던트"
+      ],
+      "detail_saved": false,
+      "detail": null
+    },
     {
       "wr_no": 1024,
       "title": "★★2027년도 상반기 광주기독병원 전공의(레지던트 1년차) 모집 공고",
