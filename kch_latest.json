@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:04:10.004813+00:00",
+  "generated_at": "2026-12-21T03:03:10.492809+00:00",
   "source": "https://www.kch.or.kr/user/board/lists/board_cd/notice",
   "keywords": [
     "전공의",
@@ -8,18 +8,6 @@
   "post_count": 20,
   "relevant_count": 2,
   "posts": [
-    {
-      "wr_no": 1030,
-      "title": "2027년도 상반기 레지던트 1년차 합격자",
-      "date": "2026-12-18",
-      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1030",
-      "relevant": true,
-      "matched_keywords": [
-        "레지던트"
-      ],
-      "detail_saved": false,
-      "detail": null
-    },
     {
       "wr_no": 1029,
       "title": "간호사(면허증 소지자) 채용공고",
@@ -47,6 +35,18 @@
       "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1026",
       "relevant": false,
       "matched_keywords": [],
+      "detail_saved": false,
+      "detail": null
+    },
+    {
+      "wr_no": 1030,
+      "title": "2027년도 상반기 레지던트 1년차 합격자",
+      "date": "2026-12-18",
+      "url": "https://www.kch.or.kr/user/board/view/board_cd/notice/wr_no/1030",
+      "relevant": true,
+      "matched_keywords": [
+        "레지던트"
+      ],
       "detail_saved": false,
       "detail": null
     },
